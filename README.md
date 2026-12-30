@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./.github/assets/logo.png" alt="Mihon Autotranslate logo" title="Mihon Autotranslate logo" width="96"/>
+<img src="./.github/assets/logo.png" alt="Fukiswap logo" title="Fukiswap logo" width="96"/>
 
-# Mihon Autotranslate
+# Fukiswap
 
 ### Read Japanese, Korean and Chinese manga in English, translated on your phone while you read
 A fork of [Mihon](https://github.com/mihonapp/mihon). Pages never leave your device.
@@ -29,9 +29,9 @@ A fork of [Mihon](https://github.com/mihonapp/mihon). Pages never leave your dev
 
 ## Download
 
-Get `mihon-autotranslate-arm64.apk` from the [releases](https://github.com/WhyNotYT/mihon-autotranslate/releases), then pick a translation model during the setup. Every series is translated from then on, unless its title says it's in English or you turn it off.
+Get the APK from the [releases](https://github.com/WhyNotYT/fukiswap/releases), then pick a translation model during the setup. Every series is translated from then on, unless its title says it's in English or you turn it off.
 
-It installs next to Mihon as its own app. To bring your library along, create a backup in Mihon (Settings → Data and storage → Create backup) and restore it in this app.
+It installs as its own app, next to Mihon and also next to Mihon Autotranslate, as this fork was called up to v1.0. To bring your library along, create a backup in the old app (Settings → Data and storage → Create backup) and restore it in Fukiswap.
 
 *For 64-bit ARM phones and tablets with Android 8.0 or higher. The Fast model takes Android 9. The Quality model is meant for 6 GB of memory or more.*
 
@@ -59,7 +59,9 @@ The models are loaded when you start reading, not for every page. Pages with mor
 
 Built with PLaMo. The models aren't part of the app, which downloads them from their makers: about 610 MB for Quality and 170 MB for Fast. Their licenses apply to how you use them, and the PLaMo Community License limits commercial use.
 
-## Everything Mihon does
+## Everything else
+
+Fukiswap keeps what Mihon can do:
 
 * Local reading of content.
 * A configurable reader with multiple viewers, reading directions and other settings.
@@ -72,27 +74,13 @@ Built with PLaMo. The models aren't part of the app, which downloads them from t
 
 ## Contributing
 
-Please report problems with what this fork adds [here](https://github.com/WhyNotYT/mihon-autotranslate/issues) and not to Mihon. The rest of this section is Mihon's.
+Please report problems and ideas [here](https://github.com/WhyNotYT/fukiswap/issues) and not to Mihon, even if they aren't about translation. Mihon's [guides](https://mihon.app/docs/guides/getting-started) and [FAQ](https://mihon.app/docs/faq/general) cover everything that isn't specific to this fork.
 
 [Code of conduct](./CODE_OF_CONDUCT.md) · [Contributing guide](./CONTRIBUTING.md)
 
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+## Credits
 
-Before reporting a new issue, take a look at the [FAQ](https://mihon.app/docs/faq/general), the [changelog](https://mihon.app/changelogs/) and the already opened [issues](https://github.com/mihonapp/mihon/issues); if you got any questions, join our [Discord server](https://discord.gg/mihon).
-
-
-### Repositories
-
-[![mihonapp/website - GitHub](https://github-stats-extended.vercel.app/api/pin/?username=mihonapp&repo=website&bg_color=161B22&text_color=c9d1d9&title_color=0877d2&icon_color=0877d2&border_radius=8&hide_border=true&description_lines_count=2)](https://github.com/mihonapp/website/)
-[![mihonapp/bitmap.kt - GitHub](https://github-stats-extended.vercel.app/api/pin/?username=mihonapp&repo=bitmap.kt&bg_color=161B22&text_color=c9d1d9&title_color=0877d2&icon_color=0877d2&border_radius=8&hide_border=true&description_lines_count=2)](https://github.com/mihonapp/bitmap.kt/)
-
-### Credits
-
-Thank you to all the people who have contributed!
-
-<a href="https://github.com/mihonapp/mihon/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=mihonapp/mihon" alt="Mihon app contributors" title="Mihon app contributors" width="800"/>
-</a>
+Fukiswap is a fork of [Mihon](https://github.com/mihonapp/mihon), which continues Tachiyomi. Thank you to [everyone who has contributed to it](https://github.com/mihonapp/mihon/graphs/contributors). Fukiswap isn't made, endorsed or supported by the Mihon project.
 
 ### Disclaimer
 

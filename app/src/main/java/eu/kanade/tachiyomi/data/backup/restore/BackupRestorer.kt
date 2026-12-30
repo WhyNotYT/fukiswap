@@ -291,7 +291,7 @@ class BackupRestorer(
     private fun writeErrorLog(): File {
         try {
             if (errors.isNotEmpty()) {
-                val file = context.createFileInCacheDir("mihon_restore_error.txt")
+                val file = context.createFileInCacheDir("fukiswap_restore_error.txt")
                 val timeZone = timeZoneContext.currentTimeZone()
 
                 file.bufferedWriter().use { out ->
